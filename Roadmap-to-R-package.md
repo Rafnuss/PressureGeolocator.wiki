@@ -1,4 +1,6 @@
 - Need to familiarised with R package structure, format etc...
-- What is the best get ERA5 data?
+- integration with cran, github, doi, website?, matlab ???
+- What is the best get ERA5 data (pressure/wind)?
 - What visual tool are available for the manual editing? Use trainset? 
 - How to structure with multiple tracks: do we code for each track individually?
+- How can we reuse existing code from GeoLight? 
