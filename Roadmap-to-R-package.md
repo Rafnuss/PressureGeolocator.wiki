@@ -1,0 +1,4 @@
+- Need to familiarised with R package structure, format etc...
+- What is the best get ERA5 data?
+- What visual tool are available for the manual editing? Use trainset? 
+- How to structure with multiple tracks: do we code for each track individually?
